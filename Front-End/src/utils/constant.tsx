@@ -80,6 +80,7 @@ export const Messages = {
   FAILED_TO_SUBMIT_DATA: "Failed to submit Data",
   PROFILE_MODIFICATION_FAILED: "Profile modification failed",
   LOGIN_FAILED: "Login failed. Please try again later",
+  LOGOUT_FAILED: "Logout failed. Please try again later",
   FAILED_FETCH_POSTAL_INFO:
     "Failed to fetch postal info. Please try again later",
   PASSWORD_UPDATED_SUCCESS: "Password updated successfully!",

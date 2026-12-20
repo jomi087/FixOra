@@ -62,7 +62,7 @@ const Nav: React.FC<NavProps> = ({ className = "" }) => {
       }
     } catch (err) {
       const error = err as AxiosError<{ message: string }>;
-      const errorMsg = error?.response?.data?.message || Messages.LOGIN_FAILED;
+      const errorMsg = error?.response?.data?.message || Messages.LOGOUT_FAILED;
       toast.error(errorMsg);
     }
   };
